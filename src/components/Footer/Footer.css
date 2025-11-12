@@ -1,0 +1,16 @@
+.footer {
+  width: 360px;
+  height: 53px;
+  background-color: #f1f1f1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  box-sizing: border-box;
+}
+
+.footer-icon {
+  width: 21px;
+  height: 21px;
+  object-fit: contain;
+}
