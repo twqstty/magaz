@@ -1,19 +1,17 @@
 .categories-container {
-  width: 421px;
+  width: 652px;
   height: 81px;
-  overflow-x: auto;
-  overflow-y: hidden;
+
 }
-.categoriea-wrap{
-  overflow: hidden;
-}
+
 .categories-scroll {
   display: flex;
+  justify-content: space-between;
   gap: 5px;
   padding: 0 5px;
+  background: white;
 
 }
-
 .category-item {
   width: 66px;
   height: 81px;
@@ -27,16 +25,10 @@
   height: 66px;
   border-radius: 15px;
   object-fit: cover;
+  cursor: pointer;
 }
 
 .category-name {
-  width: 66px;
-  height: 12px;
-  text-align: center;
-  font-size: 11px;
-  font-family: "Inter";
+  font-size: 14px;
   margin-top: 3px;
-  white-space: nowrap;
-  overflow: hidden;
-
 }

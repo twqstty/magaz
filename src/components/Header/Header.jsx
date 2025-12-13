@@ -1,23 +1,24 @@
-import React, { useState } from "react";
+import React from "react";
 import "./Header.css";
 
-const Header = ({ onSearch }) => {
-  const [searchTerm, setSearchTerm] = useState("");
+const Header = ({ setSearchActive, searchTerm, setSearchTerm }) => {
+  const handleFocus = () => {
+    setSearchActive(true);
+  };
 
-  const handleSearchChange = (e) => {
-    const value = e.target.value;
-    setSearchTerm(value);
-    onSearch(value);
+  const handleChange = (e) => {
+    setSearchTerm(e.target.value);
   };
 
   return (
     <header className="header">
       <div className="search-bar">
-        <input 
-          type="text" 
-          placeholder="Найти товары" 
+        <input
+          type="text"
+          placeholder="Найти товары"
           value={searchTerm}
-          onChange={handleSearchChange}
+          onFocus={handleFocus}
+          onChange={handleChange}
         />
       </div>
     </header>

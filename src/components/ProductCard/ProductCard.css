@@ -7,14 +7,11 @@
   position: relative;
 }
 
-.product-image-container {
-  position: relative;
-}
-
 .product-image {
-  width: 100%;
+  width: 50%;
   height: 180px;
   object-fit: cover;
+  margin-left: 26%;
 }
 
 .product-tag {
@@ -90,4 +87,10 @@
   font-size: 13px;
   font-weight: 500;
   cursor: pointer;
+
+}
+.select-btn:active {
+  background-color: #332f2f;
+  color: #f3f3f3;
+  transform: scale(1.1);
 }

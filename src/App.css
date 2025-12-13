@@ -1,12 +1,12 @@
 #root{
   display: flex;
   justify-content: center;
-  background-color: black;
   font-family: 'Roboto', sans-serif;
-
 }
 .app{
-  width: 360px;
-  height: 1369px;
+  width: auto; 
+  height: auto;
   background-color: #f1f1f1;
+
+
 }

@@ -5,6 +5,7 @@ import tshirt from "../Img/tshirt.svg";
 import solo from "../Img/solo.svg";
 import shorts from "../Img/shorts.svg";
 import jeans from "../Img/jeans.svg";
+import yamall from "../Img/yamall.svg";
 
 const categories = [
   { id: 1, name: "Аксессуар", img: yamal},
@@ -12,11 +13,11 @@ const categories = [
   { id: 3, name: "Толстовки", img: solo},
   { id: 4, name: "Куртки", img: shorts},
   { id: 5, name: "Штаны", img: jeans},
+  { id: 6, name: "Сертификаты", img: yamall}
 ];
 
 const Categories = () => {
   return (
-    <div className="categories-wrap">
       <div className="categories-container">
         <div className="categories-scroll">
           {categories.map((item) => (
@@ -27,7 +28,6 @@ const Categories = () => {
           ))}
         </div>
       </div>
-    </div>
   );
 };
 
