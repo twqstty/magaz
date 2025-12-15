@@ -45,7 +45,7 @@
     padding: 16px;
 }
 
-/* Форма входа */
+
 .login-form {
     background: white;
     border-radius: 12px;
@@ -303,8 +303,6 @@
 }
 
 
-
-/* Стили для обязательных полей */
 .required-field::before {
     content: " *";
     color: #ff4d4f;
